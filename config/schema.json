@@ -3988,6 +3988,24 @@
                     }
                 }
             },
+            "maker": {
+                "$ref": "#/$defs/types/object_null_or_true",
+                "properties": {
+                    "root_namespace": {
+                        "$ref": "#/$defs/types/scalar",
+                        "default": "App"
+                    },
+                    "generate_final_classes": {
+                        "$ref": "#/$defs/types/boolean",
+                        "default": true
+                    },
+                    "generate_final_entities": {
+                        "$ref": "#/$defs/types/boolean",
+                        "default": false
+                    }
+                },
+                "additionalProperties": false
+            },
             "nelmio_cors": {
                 "$ref": "#/$defs/types/object_null_or_true",
                 "properties": {
@@ -8970,6 +8988,72 @@
         },
         "web_link": {
             "$ref": "#/$defs/nodes/web_link"
+        },
+        "when@dev": {
+            "$ref": "#/$defs/types/object_null",
+            "properties": {
+                "api_platform": {
+                    "$ref": "#/$defs/nodes/api_platform"
+                },
+                "asset": {
+                    "$ref": "#/$defs/nodes/asset"
+                },
+                "cache": {
+                    "$ref": "#/$defs/nodes/cache"
+                },
+                "doctrine": {
+                    "$ref": "#/$defs/nodes/doctrine"
+                },
+                "doctrine_migrations": {
+                    "$ref": "#/$defs/nodes/doctrine_migrations"
+                },
+                "framework": {
+                    "$ref": "#/$defs/nodes/framework"
+                },
+                "imports": true,
+                "lexik_jwt_authentication": {
+                    "$ref": "#/$defs/nodes/lexik_jwt_authentication"
+                },
+                "maker": {
+                    "$ref": "#/$defs/nodes/maker"
+                },
+                "nelmio_cors": {
+                    "$ref": "#/$defs/nodes/nelmio_cors"
+                },
+                "parameters": true,
+                "property_access": {
+                    "$ref": "#/$defs/nodes/property_access"
+                },
+                "property_info": {
+                    "$ref": "#/$defs/nodes/property_info"
+                },
+                "router": {
+                    "$ref": "#/$defs/nodes/router"
+                },
+                "security": {
+                    "$ref": "#/$defs/nodes/security"
+                },
+                "serializer": {
+                    "$ref": "#/$defs/nodes/serializer"
+                },
+                "services": true,
+                "twig": {
+                    "$ref": "#/$defs/nodes/twig"
+                },
+                "type_info": {
+                    "$ref": "#/$defs/nodes/type_info"
+                },
+                "uid": {
+                    "$ref": "#/$defs/nodes/uid"
+                },
+                "validation": {
+                    "$ref": "#/$defs/nodes/validation"
+                },
+                "web_link": {
+                    "$ref": "#/$defs/nodes/web_link"
+                }
+            },
+            "additionalProperties": false
         }
     },
     "patternProperties": {
